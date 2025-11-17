@@ -1,0 +1,7 @@
+<suite name = "AutomationSuite">
+	<test name="FlipKartTest">
+		<Classes>
+			<class name="tests.FlipKartTest"/>
+		</Classes>
+	</test>
+</suite>
